@@ -1,0 +1,8 @@
+streamlit
+opencv-python-headless
+numpy
+python-doctr
+rapidfuzz
+gTTS
+Pillow
+torch  # Required for docTR
